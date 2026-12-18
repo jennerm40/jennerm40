@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Matt
 
-<!--
-**jennerm40/jennerm40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Maintenance planner with 13 years in automotive manufacturing, currently completing a Level 4 Data Analyst apprenticeship. I build data models and dashboards for operational decisions — reliability, downtime, planning and performance.
 
-Here are some ideas to get you started:
+**Working with:** SQL · Python (pandas) · BigQuery · Tableau · Power BI · Excel/Power Query
+**Learning now:** dbt and dimensional modelling, DAX, production SQL patterns
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **Maintenance Reliability Mart** — synthetic CMMS data modelled in BigQuery with dbt (star schema, tests, documented metrics), Power BI dashboard for MTBF, MTTR, PM compliance and downtime Pareto. *(in progress)*
+- **Production OEE & Downtime Loss Analysis** — synthetic shift data, OEE waterfall and loss tree in Tableau, Python refresh automation. *(planned)*
+- **Dashboard studies** — discount vs profitability, AI/data job salaries, sales Pareto & seasonality, built in Tableau on public data.
+
+All portfolio data is synthetic or public. No employer data.
+```
